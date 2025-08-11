@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniture EdgeCraft</title>
+    <link rel="stylesheet" href="css/buynow.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="head-logo">
+            <h2><img src="images/logo.png" alt="logo" width="70px"> EdgeCraft</h2>
+        </div>
+        <div class="nav-bar">
+            <h2><a href="index.html">Home</a></h2>
+            <h2><a href="kitchen.html">Shop</a></h2>
+            <h2><a href="about.html">About Us</a></h2>
+            <h2><a href="contact.html">Contact</a></h2>
+            <h2><a href="gallery.html">Gallery</a></h2>
+        </div>
+        <div class="contact-details">
+            <div class="search">
+                <h2>Search Here... </h2>
+                <img src="images/search.png" alt="search" width="20px" height="30px">
+            </div>
+            <a href="cart.html"><img src="images/cart.png" alt="cart"></a>
+            <img id="myBtn" src="images/contact.png" alt="contact">
+        </div>
+    </header>
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <div class="cart-bg">
+                <div class="items">
+                    <span class="close">&times;</span>
+                   <h2><a href="product detail.html">MY ORDER</a></h2>
+                    <h2><a href="tracking.html">ORDER TRACKING</a></h2>
+                    <h2><a href="index.html">SIGN IN</a></h2>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="billing">
+            <h1>Billing Details</h1><br>
+            <p>Name</p>
+            <h2>Aswin Jacob</h2><br>
+            <p>Street Address</p>
+            <h2>2/170, Chandra nag</h2><br>
+            <p>Town/City</p>
+            <h2>Coimbatore</h2><br>
+            <p>Postal Code</p>
+            <h2>641 402</h2>
+        </div>
+        <div class="order">
+            <div class="product">
+                <h2>Your Order</h2><br>
+                <div class="flex-box">
+                    <p>Products</p>
+                    <p>Subtotal</p>
+                </div>
+                <div class="flex-box">
+                    <h4>Customizable Solid Wood <br> Kitchen Island</h4>
+                    <h4>Rs.59000</h4>
+                </div>
+            </div>
+            <div class="total">
+                <p>Total</p>
+                <p>Rs.59000</p>
+            </div>
+            <div class="payment">
+                <div class="paid">
+                    <p></p>
+                    <img src="images/cod.png" alt="cod">
+                    <h3>Cash on delivery</h3>
+                </div>
+                <div class="pay">
+                    <p></p>
+                    <img src="images/upi.png" alt="upi">
+                    <h3>UPI</h3>
+                </div>
+                <div class="pay">
+                    <p></p>
+                    <img src="images/dc.png" alt="dc">
+                    <h3>Debit Card</h3>
+                </div>
+                <div class="pay">
+                    <p></p>
+                    <img src="images/cc.png" alt="cc">
+                    <h3>Credit Card</h3>
+                </div>
+                <div class="pay">
+                    <p></p>
+                    <img src="images/emi.png" alt="emi">
+                    <h3>EMI</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button><a href="index.html">Place Order</a></button>
+    <footer>
+        <div class="footer-logo">
+            <img src="images/logo.png" alt="logo">
+            <div>
+                <h2>EDGECRAFT</h2>
+                <P>2025 Edgecraft Limited</P>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="footer-content">
+                <h2>Company</h2>
+                <p>About us</p>
+                <p>Edgecraft corporate</p>
+                <p>Careers</p>
+                <p>Team</p>
+            </div>
+            <div class="footer-content">
+                <h2>Contact us</h2>
+                <p>Help & Support</p>
+                <p>Partner With us</p>
+                <p>Ride with us</p>
+            </div>
+            <div class="footer-content">
+                <h2>Available in</h2>
+                <p>Coimbatore</p>
+                <p>Bengalure</p>
+                <p>Chennai</p>
+                <p>Kolkata</p>
+            </div>
+            <div class="footer-content">
+                <h2>Legal</h2>
+                <p>Terms & Conditions</p>
+                <p>Cookie Policy</p>
+                <p>Privacy Policy</p>
+            </div>
+            <div class="footer-content">
+                <h2>Information</h2>
+                <p>Location</p>
+                <p>Email</p>
+                <p>Social Media</p>
+                <img src="images/social media.png" alt="social media" width="150">
+            </div>
+        </div>
+        <div class="bottom">
+            <h1>For better experience, download the app now</h1>
+            <div class="flexx">
+                <img src="images/playstore.png" alt="playstore" width="50px" height="50px">
+                <p><span style="color: grey;">Get it on </span><br> Google play</p>
+            </div>
+            <div class="flexx">
+                <img src="images/mac.png" alt="mac" width="50px" height="50px">
+                <p>Download on the <br> App Store</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        var modal = document.getElementById("myModal");
+        var btn = document.getElementById("myBtn");
+        var span = document.getElementsByClassName("close")[0];
+        btn.onclick = function () {
+            modal.style.display = "block";
+        }
+        span.onclick = function () {
+            modal.style.display = "none";
+        }
+        window.onclick = function (event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+
+    </script>
+</body>
+
+</html>
